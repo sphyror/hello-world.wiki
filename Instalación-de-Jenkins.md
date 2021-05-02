@@ -23,4 +23,4 @@ Comprobar estatus:
 ### Validación
 Desde un navegador web, acceder a la dirección IPv4 pública de la instancia EC2 y puerto 8080.
 
-http:<ip>:8080
+`http:<ip>:8080`
