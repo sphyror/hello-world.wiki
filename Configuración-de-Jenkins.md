@@ -27,3 +27,11 @@ Copiar la contraseña alfanumérica generada automáticamente del siguiente arch
 1. Add Maven
 > 1. Escribir nombre
 > 1. Escribir ruta de MAVEN_HOME
+
+### Git
+1. En consola EC2, ejecutar `which git` para descubrir ruta de instalación
+1. Manage Jenkins
+1. Global Tool Configuration
+1. Git
+> 1. Escribir nombre
+> 1. Escribir ruta de Git
