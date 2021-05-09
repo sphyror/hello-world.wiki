@@ -17,3 +17,10 @@
 > 1. Advanced:
 > > 1. Habilitar `Use password authentication, or use a different key`
 > > 1. Proporcionar contraseña
+
+### Configurar proyecto
+1. Post-build actions > Send build artifacts over SSH
+> 1. SSH Server: `App Server`
+> 1. Source files: `target/hello-world-0.0.1-SNAPSHOT.jar`
+> 1. Remove prefix: `target/`
+> 1. Remote directory: `.`
