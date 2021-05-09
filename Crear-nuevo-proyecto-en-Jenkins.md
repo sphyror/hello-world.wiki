@@ -8,7 +8,6 @@
 1. Configurar repositorio
 > 1. Escribir `https://github.com/sphyror/hello-world.git` como URL de repositorio
 > 1. No son necesarias credenciales de acceso
-> 1. Clic en añadir repositorio
 3. Configurar rama a construir
 > 1. Especificar `*/main`
 
