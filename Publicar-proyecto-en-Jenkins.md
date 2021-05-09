@@ -24,3 +24,4 @@
 > 1. Source files: `target/hello-world-0.0.1-SNAPSHOT.jar`
 > 1. Remove prefix: `target/`
 > 1. Remote directory: `.`
+> 1. Exec command: `java -jar hello-world-0.0.1-SNAPSHOT.jar`
