@@ -9,9 +9,7 @@
 
 ### Configurar Jenkins
 1. Instalar `Publish Over SSH`.
-1. Manage Jenkins
-1. System Configuration
-1. Configurar SSH Server
+1. Manage Jenkins > System Configuration > Configurar SSH Server
 > 1. Name: `App Server`
 > 1. Hostname: `IP`
 > 1. Username: `ec2-user`
