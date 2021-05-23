@@ -7,4 +7,4 @@ Jenkins
 Docker
 * [Instalación](https://github.com/sphyror/hello-world/wiki/Instalaci%C3%B3n-de-Docker-en-Linux)
 * [Instalación Tomcat](https://github.com/sphyror/hello-world/wiki/Instalaci%C3%B3n-de-Tomcat-en-Linux)
-* [Publicar proyecto manualmente](https://github.com/sphyror/hello-world/wiki/%23-Publicar-proyecto-como-contenedor-Docker)
+* [Publicar proyecto](https://github.com/sphyror/hello-world/wiki/%23-Publicar-proyecto-como-contenedor-Docker)
