@@ -6,17 +6,15 @@
 ### Comprobar imágenes disponibles
 `docker image ls`
 
-### Iniciar Docker
+### Crear contenedor
 
-Iniciar:
+Crear:
 
-`sudo service docker start`
+`docker run -d -p 8888:8080 --name tomcat-container tomcat`
 
-Agregar a `ec2-user` al grupo de Docker para ejecutar comandos de Docker sin usar `sudo`:
+Comprobar contenedores disponibles:
 
-`sudo usermod -a -G docker ec2-user`
-
-Reiniciar sesión SSH para que los cambios surtan efecto.
+`docker container ls`
 
 ### Validación
 
