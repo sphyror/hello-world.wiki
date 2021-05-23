@@ -15,7 +15,3 @@ Crear:
 Comprobar contenedores disponibles:
 
 `docker container ls`
-
-### Validación
-
-`docker info`
