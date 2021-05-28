@@ -5,6 +5,7 @@
 
 * Construir imagen:
 > 1. `docker build -t custom-tomcat .`
+> 1. `docker image ls`
 
 * Post-build actions > Send build artifacts over SSH
 > 1. ...
