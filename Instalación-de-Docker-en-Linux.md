@@ -1,6 +1,6 @@
 # Instalación de Docker en Linux
 ## Amazon Linux 2
-### Instalar versión LTS
+### Instalar
 `sudo amazon-linux-extras install docker`
 
 ### Iniciar Docker
